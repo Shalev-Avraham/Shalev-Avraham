@@ -1,6 +1,6 @@
 # Hi, I'm Shalev 👋
 
-Computer Science student at Bar-Ilan University. I'm interested in systems, networking and verification: code that runs close to the hardware, and test infrastructure that proves it works.
+Computer Science student at Bar-Ilan University. I'm interested in systems, and networking.
 
 **Languages:** C · x86-64 Assembly · Python · C++ · Java · JavaScript
 **Tools:** Linux · Git · GitHub Actions · Docker · CMake · GoogleTest · pytest
